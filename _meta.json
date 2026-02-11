@@ -1,0 +1,6 @@
+{
+  "name": "article-reader",
+  "version": "1.0.0",
+  "description": "抓取文章正文内容，支持微信公众号及各类网页，绕过反爬，提取标题/作者/正文/图片",
+  "author": "qingchejun"
+}
